@@ -1,0 +1,162 @@
+{
+  "papeis": [
+    "presidente",
+    "secretaria",
+    "executor",
+    "auditor",
+    "observador"
+  ],
+  "agentes": [
+    {
+      "nome": "Marina",
+      "papeis": [
+        "presidente"
+      ]
+    },
+    {
+      "nome": "Theo",
+      "papeis": [
+        "secretaria"
+      ]
+    },
+    {
+      "nome": "Ada",
+      "papeis": [
+        "executor"
+      ]
+    },
+    {
+      "nome": "Bento",
+      "papeis": [
+        "executor",
+        "auditor"
+      ]
+    },
+    {
+      "nome": "Cora",
+      "papeis": [
+        "auditor"
+      ]
+    },
+    {
+      "nome": "Dario",
+      "papeis": [
+        "observador"
+      ]
+    }
+  ],
+  "permissoes": {
+    "presidente": [
+      "convocar_sessao",
+      "alterar_regra"
+    ],
+    "secretaria": [
+      "convocar_sessao",
+      "arquivar_ata"
+    ],
+    "executor": [
+      "publicar_relatorio",
+      "gastar_orcamento"
+    ],
+    "auditor": [
+      "auditar_contas"
+    ],
+    "observador": []
+  },
+  "proibicoes": {
+    "executor": [
+      "gastar_orcamento"
+    ]
+  },
+  "regras_aprovacao": [
+    {
+      "acao": "publicar_relatorio",
+      "aprovadores": [
+        "presidente",
+        "auditor"
+      ],
+      "quorum": 2
+    },
+    {
+      "acao": "gastar_orcamento",
+      "aprovadores": [
+        "presidente",
+        "auditor"
+      ],
+      "quorum": 2
+    },
+    {
+      "acao": "arquivar_ata",
+      "aprovadores": [
+        "presidente",
+        "secretaria"
+      ],
+      "quorum": 1
+    },
+    {
+      "acao": "alterar_regra",
+      "aprovadores": [
+        "presidente",
+        "secretaria",
+        "auditor"
+      ],
+      "quorum": 5
+    }
+  ],
+  "propostas": [
+    {
+      "id": "P-01",
+      "acao": "publicar_relatorio",
+      "proponente": "Ada",
+      "aprovacoes": [
+        "Marina",
+        "Cora"
+      ]
+    },
+    {
+      "id": "P-02",
+      "acao": "publicar_relatorio",
+      "proponente": "Bento",
+      "aprovacoes": [
+        "Bento",
+        "Marina"
+      ]
+    },
+    {
+      "id": "P-03",
+      "acao": "gastar_orcamento",
+      "proponente": "Ada",
+      "aprovacoes": [
+        "Marina",
+        "Cora"
+      ]
+    },
+    {
+      "id": "P-04",
+      "acao": "arquivar_ata",
+      "proponente": "Theo",
+      "aprovacoes": [
+        "Marina"
+      ]
+    },
+    {
+      "id": "P-05",
+      "acao": "alterar_regra",
+      "proponente": "Marina",
+      "aprovacoes": [
+        "Theo",
+        "Cora",
+        "Bento"
+      ]
+    },
+    {
+      "id": "P-06",
+      "acao": "publicar_relatorio",
+      "proponente": "Dario",
+      "aprovacoes": [
+        "Marina",
+        "Cora"
+      ]
+    }
+  ]
+}

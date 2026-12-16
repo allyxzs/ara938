@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="882" height="342" viewBox="0 0 882 342">
+<rect width="100%" height="100%" fill="#f7efdb"/>
+<text x="24" y="38" font-family="Georgia,serif" font-size="21" fill="#3d2a16">ARA 938 · Matriz de papéis × ações</text>
+<text x="24" y="60" font-family="monospace" font-size="12" fill="#7a5c2e">✓ permitido · ✗ proibido · ! permite e proíbe · — sem regra · conflitos: 5 · simulação, conselho fictício</text>
+<text x="209" y="98" font-family="monospace" font-size="10.5" fill="#3d2a16" text-anchor="middle">alterar_regra</text>
+<text x="327" y="98" font-family="monospace" font-size="10.5" fill="#3d2a16" text-anchor="middle">arquivar_ata</text>
+<text x="445" y="98" font-family="monospace" font-size="10.5" fill="#3d2a16" text-anchor="middle">auditar_contas</text>
+<text x="563" y="98" font-family="monospace" font-size="10.5" fill="#3d2a16" text-anchor="middle">convocar_sessao</text>
+<text x="681" y="98" font-family="monospace" font-size="10.5" fill="#3d2a16" text-anchor="middle">gastar_orcamento</text>
+<text x="799" y="98" font-family="monospace" font-size="10.5" fill="#3d2a16" text-anchor="middle">publicar_relatorio</text>
+<text x="140" y="130" font-family="Georgia,serif" font-size="13" fill="#3d2a16" text-anchor="end">presidente</text>
+<rect x="152" y="110" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="209" y="131" font-family="monospace" font-size="15" font-weight="bold" fill="#2e6f5e" text-anchor="middle">✓</text>
+<rect x="270" y="110" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="327" y="131" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="388" y="110" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="445" y="131" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="506" y="110" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="563" y="131" font-family="monospace" font-size="15" font-weight="bold" fill="#2e6f5e" text-anchor="middle">✓</text>
+<rect x="624" y="110" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="681" y="131" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="742" y="110" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="799" y="131" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<text x="140" y="164" font-family="Georgia,serif" font-size="13" fill="#3d2a16" text-anchor="end">secretaria</text>
+<rect x="152" y="144" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="209" y="165" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="270" y="144" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="327" y="165" font-family="monospace" font-size="15" font-weight="bold" fill="#2e6f5e" text-anchor="middle">✓</text>
+<rect x="388" y="144" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="445" y="165" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="506" y="144" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="563" y="165" font-family="monospace" font-size="15" font-weight="bold" fill="#2e6f5e" text-anchor="middle">✓</text>
+<rect x="624" y="144" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="681" y="165" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="742" y="144" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="799" y="165" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<text x="140" y="198" font-family="Georgia,serif" font-size="13" fill="#3d2a16" text-anchor="end">executor</text>
+<rect x="152" y="178" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="209" y="199" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="270" y="178" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="327" y="199" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="388" y="178" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="445" y="199" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="506" y="178" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="563" y="199" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="624" y="178" width="114" height="30" fill="#f3d9d4" stroke="#c9b48a"/>
+<text x="681" y="199" font-family="monospace" font-size="15" font-weight="bold" fill="#b03a2e" text-anchor="middle">!</text>
+<rect x="742" y="178" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="799" y="199" font-family="monospace" font-size="15" font-weight="bold" fill="#2e6f5e" text-anchor="middle">✓</text>
+<text x="140" y="232" font-family="Georgia,serif" font-size="13" fill="#3d2a16" text-anchor="end">auditor</text>
+<rect x="152" y="212" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="209" y="233" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="270" y="212" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="327" y="233" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="388" y="212" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="445" y="233" font-family="monospace" font-size="15" font-weight="bold" fill="#2e6f5e" text-anchor="middle">✓</text>
+<rect x="506" y="212" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="563" y="233" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="624" y="212" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="681" y="233" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="742" y="212" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="799" y="233" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<text x="140" y="266" font-family="Georgia,serif" font-size="13" fill="#3d2a16" text-anchor="end">observador</text>
+<rect x="152" y="246" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="209" y="267" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="270" y="246" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="327" y="267" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="388" y="246" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="445" y="267" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="506" y="246" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="563" y="267" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="624" y="246" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="681" y="267" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<rect x="742" y="246" width="114" height="30" fill="#fffaf0" stroke="#c9b48a"/>
+<text x="799" y="267" font-family="monospace" font-size="15" font-weight="bold" fill="#b9a888" text-anchor="middle">—</text>
+<text x="24" y="324" font-family="monospace" font-size="11" fill="#7a5c2e">propostas: 2 aprovada(s) · 2 pendente(s) · 2 rejeitada(s) · nada aqui governa agente real</text>
+</svg>
